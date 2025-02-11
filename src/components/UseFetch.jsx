@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-// import Box from '@mui/material/Box';
+
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
 import { useNavigate } from "react-router-dom";
-import './UseFetch.css';  // Import the CSS file
+import './UseFetch.css';  
 import { Button } from "@mui/material";
 
 function UseFetch() {
@@ -13,7 +13,7 @@ function UseFetch() {
     useEffect(() => {
         async function fetchfunction() {
             try {
-                const response = await fetch('http://localhost:4500/employee');
+                const response = await fetch('https://6791d363cf994cc680478d2e.mockapi.io/Todo/User');
                 if (response.ok) {
                     const getingjsonData = await response.json();
                     setData(getingjsonData);
@@ -31,7 +31,7 @@ function UseFetch() {
 
     const deleteFunction = async (id) => {
         try {
-            const response = await fetch(`http://localhost:4500/employee/${id}`, {
+            const response = await fetch(`https://6791d363cf994cc680478d2e.mockapi.io/Todo/User/${id}`, {
                 method: "DELETE",
             });
 
@@ -50,8 +50,8 @@ function UseFetch() {
 
     return (
         <div>
-            <Button style={{marginLeft:"20px"}} variant="contained" onClick={() => navigate('/newdata')} >Add Data</Button>
-           
+            <Button style={{ marginLeft: "20px" }} variant="contained" onClick={() => navigate('/newdata')} >Add Data</Button>
+
             <div className="card-container">
                 {data.map((data) => (
                     <Card key={data.id} sx={{ minWidth: 275 }} className="card">
@@ -72,9 +72,9 @@ function UseFetch() {
                                 Mail: {data.mail}
                             </Typography>
                         </CardContent>
-                        <Button  style={{backgroundColor:"#988f8f",color:"white"}} color="secondary" onClick={() => navigate(`/updatedata/${data.id}`)} >Edit</Button>
-                       {} <Button  style={{backgroundColor:"#c31e1e",color:"white"}} color="secondary" onClick={() => deleteFunction(data.id)} >Delete</Button>
-                      
+                        <Button style={{ backgroundColor: "#988f8f", color: "white" }} color="secondary" onClick={() => navigate(`/updatedata/${data.id}`)} >Edit</Button>
+                        { } <Button style={{ backgroundColor: "#c31e1e", color: "white" }} color="secondary" onClick={() => deleteFunction(data.id)} >Delete</Button>
+
                     </Card>
                 ))}
             </div>

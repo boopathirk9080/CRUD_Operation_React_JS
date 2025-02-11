@@ -15,11 +15,11 @@ function AddEmployeeData() {
         mail: ''
     });
 
-    // Fetch existing data on mount
+    // Fetch existing data for re-edit 
     useEffect(() => {
         async function fetchData() {
             try {
-                const response = await fetch(`http://localhost:4500/employee/${id}`);
+                const response = await fetch(`https://6791d363cf994cc680478d2e.mockapi.io/Todo/User/${id}`);
                 if (response.ok) {
                     const data = await response.json();
                     setFormData(data); // Set the existing data in form
@@ -51,7 +51,7 @@ function AddEmployeeData() {
         console.log(formData);
 
         try {
-            const response = await fetch(`http://localhost:4500/employee/${id}`, {
+            const response = await fetch(`https://6791d363cf994cc680478d2e.mockapi.io/Todo/User/${id}`, {
                 method: "PUT",
                 headers: {
                     "Content-Type": "application/json"
@@ -76,7 +76,7 @@ function AddEmployeeData() {
             <center>
                 <Paper component='form' elevation={20} className="form-container" onSubmit={handleSubmit}>
                     <Typography variant='h5' className="form-title">Update Employee Data</Typography>
-                    
+
                     <div className="form-group">
                         <label htmlFor="name">Name</label>
                         <input id='name' type="text" className="input-field" name="name" value={formData.name} onChange={handleChange} />

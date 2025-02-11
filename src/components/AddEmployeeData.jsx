@@ -1,5 +1,5 @@
 import { Paper, Typography } from '@mui/material';
-import  { useState } from 'react';
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './AddEmployeeData.css';
 
@@ -25,7 +25,7 @@ function AddEmployeeData() {
         console.log(formData);
 
         try {
-            const response = await fetch('http://localhost:4500/employee', {
+            const response = await fetch('https://6791d363cf994cc680478d2e.mockapi.io/Todo/User', {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
