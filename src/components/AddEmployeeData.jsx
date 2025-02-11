@@ -59,23 +59,28 @@ function AddEmployeeData() {
                     <Typography variant='h5' className="form-title">New Data</Typography>
                     <div className="form-group">
                         <label htmlFor="name">Name</label>
-                        <input id='name' type="text" className="input-field" value={formData.name} required onChange={handleChange} />
+                        <input id='name' type="text" className="input-field" value={formData.name} required
+                            onChange={handleChange} />
                     </div>
                     <div className="form-group">
                         <label htmlFor="age">Age</label>
-                        <input id='age' type="text" className="input-field" value={formData.age} required onChange={handleChange} />
+                        <input id='age' type="text" className="input-field" value={formData.age} required
+                            onChange={handleChange} />
                     </div>
                     <div className="form-group">
                         <label htmlFor="gender">Gender</label>
-                        <input id='gender' type="text" className="input-field" value={formData.gender} required onChange={handleChange} />
+                        <input id='gender' type="text" className="input-field" value={formData.gender} required
+                            onChange={handleChange} />
                     </div>
                     <div className="form-group">
                         <label htmlFor="department">Department</label>
-                        <input id='department' type="text" className="input-field" value={formData.department} required onChange={handleChange} />
+                        <input id='department' type="text" className="input-field" value={formData.department} required
+                            onChange={handleChange} />
                     </div>
                     <div className="form-group">
                         <label htmlFor="mail">Mail</label>
-                        <input id='mail' type="text" className="input-field" value={formData.mail} required onChange={handleChange} />
+                        <input id='mail' type="text" className="input-field" value={formData.mail} required
+                            onChange={handleChange} />
                     </div>
                     <button type="submit" className="submit-button">Add Data</button>
                 </Paper>

@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
-
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
 import { useNavigate } from "react-router-dom";
-import './UseFetch.css';  
+import './UseFetch.css';
 import { Button } from "@mui/material";
 
 function UseFetch() {
@@ -72,8 +71,21 @@ function UseFetch() {
                                 Mail: {data.mail}
                             </Typography>
                         </CardContent>
-                        <Button style={{ backgroundColor: "#988f8f", color: "white" }} color="secondary" onClick={() => navigate(`/updatedata/${data.id}`)} >Edit</Button>
-                        { } <Button style={{ backgroundColor: "#c31e1e", color: "white" }} color="secondary" onClick={() => deleteFunction(data.id)} >Delete</Button>
+                        <Button
+                            style={{
+                                backgroundColor: "#988f8f",
+                                color: "white"
+                            }}
+                            color="secondary"
+                            onClick={() => navigate(`/updatedata/${data.id}`)} >
+                            Edit
+                        </Button>
+
+                        { }   <Button
+                            style={{ backgroundColor: "#c31e1e", color: "white" }}
+                            color="secondary" onClick={() => deleteFunction(data.id)} >
+                            Delete
+                        </Button>
 
                     </Card>
                 ))}

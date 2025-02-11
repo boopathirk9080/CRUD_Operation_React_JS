@@ -79,27 +79,32 @@ function AddEmployeeData() {
 
                     <div className="form-group">
                         <label htmlFor="name">Name</label>
-                        <input id='name' type="text" className="input-field" name="name" value={formData.name} onChange={handleChange} />
+                        <input id='name' type="text" className="input-field" name="name" value={formData.name}
+                            onChange={handleChange} />
                     </div>
 
                     <div className="form-group">
                         <label htmlFor="age">Age</label>
-                        <input id='age' type="text" className="input-field" name="age" value={formData.age} onChange={handleChange} />
+                        <input id='age' type="text" className="input-field" name="age" value={formData.age}
+                            onChange={handleChange} />
                     </div>
 
                     <div className="form-group">
                         <label htmlFor="gender">Gender</label>
-                        <input id='gender' type="text" className="input-field" name="gender" value={formData.gender} onChange={handleChange} />
+                        <input id='gender' type="text" className="input-field" name="gender" value={formData.gender}
+                            onChange={handleChange} />
                     </div>
 
                     <div className="form-group">
                         <label htmlFor="department">Department</label>
-                        <input id='department' type="text" className="input-field" name="department" value={formData.department} onChange={handleChange} />
+                        <input id='department' type="text" className="input-field" name="department" value={formData.department}
+                            onChange={handleChange} />
                     </div>
 
                     <div className="form-group">
                         <label htmlFor="mail">Mail</label>
-                        <input id='mail' type="text" className="input-field" name="mail" value={formData.mail} onChange={handleChange} />
+                        <input id='mail' type="text" className="input-field" name="mail" value={formData.mail}
+                            onChange={handleChange} />
                     </div>
 
                     <button type="submit" className="submit-button">Save</button>
